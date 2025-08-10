@@ -1,0 +1,145 @@
+:root {
+  --primary-color: #a855f7;
+  --text-glow: 0 0 10px #a855f7, 0 0 20px #9333ea;
+  --background-dark: #1f103f;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.95);
+  background-color: var(--background-dark);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(145deg, #1f103f, #2a0f4a);
+  color: white;
+}
+
+a {
+  font-weight: 600;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-shadow: var(--text-glow);
+  color: #c084fc;
+}
+
+h1 {
+  font-size: 3rem;
+  background: linear-gradient(to right, #9333ea, #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: var(--text-glow);
+  margin: 0.5em 0;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #d1d5db;
+  text-align: center;
+  max-width: 600px;
+  margin-bottom: 1em;
+}
+
+button {
+  border-radius: 12px;
+  border: none;
+  padding: 0.8em 1.6em;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: var(--primary-color);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 15px #9333ea;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #c084fc;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #111827;
+    background-color: #f9fafb;
+  }
+
+  body {
+    background: linear-gradient(145deg, #e0e7ff, #f3e8ff);
+    color: #1f2937;
+  }
+
+  h1 {
+    text-shadow: none;
+    -webkit-text-fill-color: initial;
+    color: #6b21a8;
+  }
+
+  p {
+    color: #374151;
+  }
+
+  button {
+    background-color: #8b5cf6;
+    color: white;
+    box-shadow: none;
+  }
+
+  button:hover {
+    background-color: #7c3aed;
+  }
+  .concept-list img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  .concept-list {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    padding: 0;
+    margin-top: 2rem;
+    flex-wrap: wrap; /* Cho responsive nếu thu nhỏ */
+  }
+
+  .concept-list li {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    border-radius: 12px;
+    max-width: 220px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .concept-list li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(168, 85, 247, 0.3);
+  }
+
+  .concept-list img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+  }
+}
