@@ -1,0 +1,41 @@
+.weatherWidget {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: #3a3a3a;
+  padding: 20px;
+  border-radius: 15px;
+  min-width: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.temperature {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.date {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 15px;
+}
+
+.locationIcon {
+  font-size: 1rem;
+}
+
+.weatherIcon {
+  font-size: 2rem;
+  text-align: center;
+}

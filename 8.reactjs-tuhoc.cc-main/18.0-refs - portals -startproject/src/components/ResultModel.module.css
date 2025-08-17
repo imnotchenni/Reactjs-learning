@@ -1,0 +1,30 @@
+.modal {
+  border: none;
+  border-radius: 10px;
+  padding: 20px 30px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  color: #4a3aff; /* xanh tím giống ảnh */
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #4a3aff;
+  font-weight: bold;
+}
+
+.closeBtn {
+  margin-top: 15px;
+  padding: 6px 16px;
+  background: linear-gradient(to right, #1cb5e0, #000046);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}

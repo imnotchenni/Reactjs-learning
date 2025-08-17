@@ -1,0 +1,105 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff8e8e 50%, #ffa5a5 100%);
+  color: #2c2c2c;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  position: relative;
+  transition: padding-left 0.3s ease;
+}
+
+.mainContent {
+  max-width: 800px;
+  margin: 0 auto;
+  padding-top: 100px;
+  transition: margin-left 0.3s ease;
+}
+
+.titleSection {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.titleLine {
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #ffffff, transparent);
+  margin: 20px 0;
+  border-radius: 2px;
+}
+
+.titleContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0;
+  color: #2c2c2c;
+  text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.3);
+}
+
+.titleInput {
+  font-size: 3rem;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  color: #2c2c2c;
+  text-align: center;
+  outline: none;
+  width: 300px;
+  padding: 10px;
+}
+
+.editButton {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+.editButton:hover {
+  background-color: #444;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .app {
+    padding: 15px;
+  }
+
+  .mainContent {
+    padding-top: 90px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .titleInput {
+    font-size: 2.5rem;
+    width: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 10px;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .titleInput {
+    font-size: 2rem;
+    width: 200px;
+  }
+}

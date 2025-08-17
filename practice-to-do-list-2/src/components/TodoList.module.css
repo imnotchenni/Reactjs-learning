@@ -1,0 +1,79 @@
+.todoList {
+  width: 100%;
+}
+
+.inputSection {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.taskInput {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #444;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.taskInput::placeholder {
+  color: #aaa;
+}
+
+.addButton {
+  padding: 15px 25px;
+  background-color: #555;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.addButton:hover {
+  background-color: #666;
+}
+
+.tasksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.taskItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #444;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.taskItem:hover {
+  background-color: #4a4a4a;
+}
+
+.taskText {
+  color: white;
+  font-size: 1rem;
+}
+
+.deleteButton {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+.deleteButton:hover {
+  background-color: #666;
+}

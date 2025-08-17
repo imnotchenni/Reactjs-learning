@@ -1,0 +1,143 @@
+.aboutContainer {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fcfcf7 0%, #f5eead 100%);
+  padding: 120px 2rem 2rem;
+}
+
+.aboutContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.aboutLeft {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.vegetableImage {
+  position: relative;
+  max-width: 100%;
+}
+
+.vegetableImg {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(139, 115, 85, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.vegetableImg:hover {
+  transform: translateY(-10px);
+}
+
+.aboutTitle {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.aboutSubtitle {
+  font-size: 1.3rem;
+  color: #8b7355;
+  font-weight: 600;
+  margin: 0;
+}
+
+.aboutText {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.aboutText p {
+  font-size: 1.1rem;
+  color: #6c757d;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.aboutStats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.statNumber {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #8b7355;
+}
+
+.statLabel {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-top: 0.5rem;
+}
+
+.learnMoreBtn {
+  padding: 1rem 2rem;
+  background: #8b7355;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.learnMoreBtn:hover {
+  background: #6b5b3f;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(139, 115, 85, 0.3);
+}
+
+.aboutRight {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .aboutContainer {
+    padding: 100px 1rem 2rem;
+  }
+
+  .aboutContent {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .aboutTitle {
+    font-size: 2.5rem;
+  }
+
+  .aboutStats {
+    justify-content: center;
+  }
+
+  .learnMoreBtn {
+    align-self: center;
+  }
+
+  .vegetableImg {
+    max-width: 300px;
+  }
+}
